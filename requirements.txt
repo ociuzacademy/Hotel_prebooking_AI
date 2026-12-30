@@ -1,0 +1,17 @@
+asgiref==3.11.1
+Django==5.2
+mysqlclient==2.2.8
+pillow==12.2.0
+sqlparse==0.5.5
+tzdata==2026.2
+python-dotenv
+python-docx
+# RAG chatbot (same stack as the rag_chatbot project)
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-google-genai
+faiss-cpu
+sentence-transformers
+pypdf
